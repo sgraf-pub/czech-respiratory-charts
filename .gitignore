@@ -1,0 +1,7 @@
+.venv/
+.agent_scratch/
+__pycache__/
+*.pyc
+.pytest_cache/
+cache/
+output/
